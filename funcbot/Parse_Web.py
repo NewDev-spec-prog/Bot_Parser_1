@@ -69,6 +69,3 @@ async def final(user_url: str, book_search: str):
                         return result, dict_result
     else:
         return 0
-                    
-
-print(asyncio.run(final('https://books.toscrape.com/catalogue/category/books/travel_2/index.html', "It's Only the Himalayas")))
